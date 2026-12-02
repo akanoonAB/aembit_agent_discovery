@@ -1,0 +1,14 @@
+# Per-run output and anything that could hold host info or secrets
+output/
+sample_report.json
+*.tfvars
+!*.tfvars.example
+*.tfstate
+*.tfstate.*
+.terraform/
+ 
+# Clutter
+*.zip
+.DS_Store
+__pycache__/
+*.pyc
